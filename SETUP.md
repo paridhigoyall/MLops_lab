@@ -96,7 +96,7 @@ may silently use a different Python and half the imports will fail.
 
 ```powershell
 cd labs\P01-workbench
-..\..\.venv\Scripts\python -m jupyter lab P01.ipynb
+..\..\.venv\Scripts\
 ```
 
 Your browser opens with the first practical. Run the first two cells.
